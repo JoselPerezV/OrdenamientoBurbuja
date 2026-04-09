@@ -8,5 +8,16 @@ public class OrdenamientoBurbuja {
         System.out.println(Arrays.toString(arr));
         
         // ordenar el arrgelo
+        int n = arr.length;
+        for(int i =0; i< n-1;i++){
+        for(int j = i+1;j<n;j++){
+            if(arr[i] > arr[j]){
+                int aux = arr[j];
+                arr[j]=arr[i];
+                arr[i]=aux;
+            
+            }
+        }
+        }
     }
 }
