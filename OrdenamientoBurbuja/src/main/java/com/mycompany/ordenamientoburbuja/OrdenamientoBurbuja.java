@@ -19,5 +19,6 @@ public class OrdenamientoBurbuja {
             }
         }
         }
+        System.out.println(Arrays.toString(arr));
     }
 }
